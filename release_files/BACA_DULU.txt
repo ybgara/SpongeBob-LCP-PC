@@ -1,0 +1,6 @@
+﻿1. Ekstrak semua isi ZIP ke satu folder.
+2. Buka Launcher.exe.
+3. Klik SETUP, pilih ISO game milikmu.
+4. Klik PLAY. Start pertama agak lama.
+
+Catatan: versi BETA, belum diuji di PC tanpa Visual Studio. Port tidak resmi. Pakai salinan game milikmu sendiri.
